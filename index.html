@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Монетка</title>
-<meta name="theme-color" content="#111113">
+<meta name="theme-color" content="#0b1120">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Монетка">
@@ -12,13 +12,13 @@
 <link rel="manifest" href="manifest.json">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-:root{--bg:#111113;--text:#f2f1ee;--mute:#85848a;--line:#2a2a2f}
+:root{--bg:#0b1120;--text:#f2f1ee;--mute:#85848a;--line:#232c42}
 html{background:var(--bg);min-height:calc(100% + env(safe-area-inset-top))}
 /* фон на весь экран; свечения гаснут до нижнего края, чтобы не было полосы */
 body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100vh;z-index:-1;pointer-events:none;background:
-  radial-gradient(90% 55% at 15% 0%,rgba(110,90,220,.38),transparent 70%),
-  radial-gradient(80% 50% at 100% 35%,rgba(225,100,160,.22),transparent 70%),
-  radial-gradient(100% 28% at 30% 72%,rgba(40,160,170,.2),transparent 100%)}
+  radial-gradient(90% 55% at 15% 0%,rgba(56,110,220,.38),transparent 70%),
+  radial-gradient(80% 50% at 100% 35%,rgba(70,190,210,.16),transparent 70%),
+  radial-gradient(100% 28% at 30% 72%,rgba(90,80,200,.2),transparent 100%)}
 body{min-height:100vh;
   color:var(--text);
   font-family:-apple-system,system-ui,sans-serif;font-weight:600;padding:calc(env(safe-area-inset-top) + 20px) 28px calc(env(safe-area-inset-bottom) + 20px)}
@@ -31,7 +31,7 @@ h1{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;
 .layer{position:absolute;inset:0;border-radius:50%;background:#8f8b82}
 .face{position:absolute;inset:0;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;
   backface-visibility:hidden;-webkit-backface-visibility:hidden;
-  background:linear-gradient(145deg,#fbf6ec 0%,#d9d0e6 45%,#b9c9d8 70%,#e6d3cf 100%);box-shadow:inset 0 0 0 1px #f6f4ee}
+  background:linear-gradient(145deg,#fbf6ec 0%,#cfdcf0 45%,#b4d3dc 70%,#d6e6e0 100%);box-shadow:inset 0 0 0 1px #f6f4ee}
 .face::before{content:"";position:absolute;inset:10px;border-radius:50%;border:1px solid rgba(60,55,45,.25)}
 .front{transform:translateZ(6px)}
 .back{transform:rotateX(180deg) translateZ(6px)}
@@ -42,7 +42,7 @@ h1{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;
 .face .custom{max-width:142px;font-weight:800;line-height:1.15;color:#4a463d;overflow-wrap:anywhere;text-shadow:0 1px 0 rgba(255,255,255,.7)}
 #result{margin:22px 0;font-size:20px;font-weight:700;min-height:26px;text-align:center;overflow-wrap:anywhere}
 button{font:inherit;font-weight:700;border:0;background:none;color:inherit;cursor:pointer}
-#flip{width:100%;padding:15px;border-radius:99px;font-size:16px;font-weight:800;background:linear-gradient(100deg,#c9bfff,#f3c4da 55%,#ffe0bd);color:#17151c;transition:opacity .2s}
+#flip{width:100%;padding:15px;border-radius:99px;font-size:16px;font-weight:800;background:linear-gradient(100deg,#b7ccff,#b5e6ee 55%,#cdf3df);color:#17151c;transition:opacity .2s}
 #flip:disabled{opacity:.4}
 .card{width:100%;margin-top:28px}
 .card h2{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
