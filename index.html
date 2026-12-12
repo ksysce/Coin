@@ -13,10 +13,14 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 :root{--bg:#111113;--text:#f2f1ee;--mute:#85848a;--line:#2a2a2f}
-body{min-height:100vh;min-height:100dvh;background:
+html{background:var(--bg);min-height:calc(100% + env(safe-area-inset-top))}
+/* фон на весь экран; свечения гаснут до нижнего края, чтобы не было полосы */
+body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100vh;z-index:-1;pointer-events:none;background:
   radial-gradient(90% 55% at 15% 0%,rgba(110,90,220,.38),transparent 70%),
   radial-gradient(80% 50% at 100% 35%,rgba(225,100,160,.22),transparent 70%),
-  radial-gradient(100% 50% at 30% 100%,rgba(40,160,170,.22),transparent 70%),var(--bg);color:var(--text);
+  radial-gradient(100% 28% at 30% 72%,rgba(40,160,170,.2),transparent 100%)}
+body{min-height:100vh;
+  color:var(--text);
   font-family:-apple-system,system-ui,sans-serif;font-weight:600;padding:calc(env(safe-area-inset-top) + 20px) 28px calc(env(safe-area-inset-bottom) + 20px)}
 main{max-width:360px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
 h1{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--mute)}
